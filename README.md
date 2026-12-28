@@ -14,8 +14,6 @@ Most product stories stop at the tool names. Mine start with the question, and e
 - **Product & pricing** — I own the roadmap and the hard trade-offs: delivery rules, model economics, and burst capacity.
 - **Live production** — I treat an agent’s first explanation as a hypothesis, verify it against independent data, and turn recurring checks into skills.
 
-**Read the actual cases, specs & evidence → [mhghotbi.github.io/how-i-run-product](https://mhghotbi.github.io/how-i-run-product/)** · [فارسی](https://mhghotbi.github.io/how-i-run-product/#fa) · [source repo](https://github.com/mhghotbi/how-i-run-product)
-
 ### Agent operating contract
 
 ```text
